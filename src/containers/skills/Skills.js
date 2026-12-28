@@ -1,6 +1,7 @@
 import React from "react";
 import "./Skills.css";
 import SkillSection from "./SkillSection";
+import { technicalSkills } from "../../portfolio";
 import { Fade } from "react-reveal";
 
 export default function Skills(props) {
@@ -15,6 +16,21 @@ export default function Skills(props) {
         </Fade>
       </div>
       <SkillSection theme={theme} />
+      <Fade bottom duration={2000} distance="20px">
+        <div className="technical-skills">
+          <h1 className="skills-heading" style={{ color: theme.text }}>
+            {technicalSkills.title}
+          </h1>
+          <ul className="technical-skills-list">
+            {technicalSkills.categories.map((category) => (
+              <li key={category.name} style={{ color: theme.secondaryText }}>
+                <strong style={{ color: theme.text }}>{category.name}:</strong>{" "}
+                {category.items}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </Fade>
     </div>
   );
 }

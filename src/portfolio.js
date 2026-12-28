@@ -170,6 +170,36 @@ const skills = {
   ],
 };
 
+// Technical Skills (shown as a list on the home page)
+const technicalSkills = {
+  title: "Technical Skills",
+  categories: [
+    { name: "Languages", items: "Python, C++, Java, JavaScript, C, SQL" },
+    {
+      name: "Backend & APIs",
+      items:
+        "Django, Django REST Framework, FastAPI, Celery, Flask, Node.js, Express.js, REST APIs, Microservices",
+    },
+    {
+      name: "Databases & Systems",
+      items:
+        "PostgreSQL, MySQL, MongoDB, Database Design, Indexing, Query Optimization, Caching, Concurrency",
+    },
+    { name: "Cloud & DevOps", items: "AWS, Git, Linux" },
+    {
+      name: "AI/ML & GenAI",
+      items:
+        "LangChain, LangGraph, RAG, Pandas, TensorFlow, Scikit-learn, Vector Databases (FAISS, Pinecone)",
+    },
+    {
+      name: "Computer Vision",
+      items:
+        "YOLOv5, Faster R-CNN, ResNet, EfficientNet, Image Classification, Object Detection",
+    },
+    { name: "Frontend", items: "React, HTML, CSS" },
+  ],
+};
+
 // Education Page
 const competitiveSites = {
   competitiveSites: [
@@ -204,8 +234,8 @@ const competitiveSites = {
 const degrees = {
   degrees: [
     {
-      title: "Indian Institute of Technology Dharwad",
-      subtitle: "B.Tech. in Mechnical Engineering",
+      title: "Indian Institute of Technology, Dharwad (IIT Dh)",
+      subtitle: "Bachelor of Technology (B.Tech) in Mechanical Engineering",
       logo_path: "iidh_logo.svg",
       alt_name: "IITDh",
       duration: "2020 - 2024",
@@ -379,6 +409,11 @@ const achievements = {
       title: "700+ problems solved",
       description: "Algorithmic problems across LeetCode and GeeksforGeeks.",
     },
+    {
+      icon: "🏅",
+      title: "4th position",
+      description: "Secured in the Inter IIT Case Study Competition.",
+    },
   ],
 };
 
@@ -400,32 +435,40 @@ const experience = {
           company_url: "https://www.dvara.com/",
           logo_path: "dvara_logo.png",
           duration: "May 2024 - Present",
-          roles: [
-            {
-              title: "Senior Software Engineer",
-              duration: "May 2025 - Present",
-            },
-            { title: "Software Engineer", duration: "May 2024 - May 2025" },
-          ],
           location: "Hyderabad, India",
           tech: [
             "Python",
             "Django",
-            "FastAPI",
+            "DRF",
             "Celery",
+            "FastAPI",
             "PostgreSQL",
             "AWS",
             "React",
           ],
-          description: [
-            "Owned production backend services for a crop-insurance platform, covering REST API design, PostgreSQL data modelling, asynchronous processing, and AWS deployments.",
-            "Built a multi-stage transaction reconciliation and approval workflow in Django, processing ~10K transactions and repayments per month and reducing reconciliation from hours of manual checks to minutes. Implemented stage-specific validation, API orchestration, and a manual-review queue for mismatched records, routing exceptions for human review.",
-            "Designed Celery-based task orchestration with each reconciliation stage executed as a separate task, configurable retries for recoverable failures, and failure isolation to prevent bad records from blocking batch processing.",
-            "Implemented shared API quota enforcement for services used by multiple internal teams, combining cached usage limits with counters distributed across 10 database rows to reduce contention on a single hot row.",
-            "Built parallel geospatial processing pipelines that partition thousands of grid cells into non-overlapping chunks across multiple workers, preventing duplicate processing during large backfills.",
-            "Developed data pipelines to synchronize geospatial parameters from external APIs and Google datasets across platform database tables.",
-            "Led development of a Django + React farm-digitization platform, automating farm-boundary capture through GPS-guided, landmark-based workflows and geospatial validation.",
-            "Built a FastAPI + React image-annotation platform supporting approximately 20 concurrent annotators, storing images and labels in AWS S3 and a database to produce a ground-truth dataset of approximately 7,000 images.",
+          // Wrap text in **double asterisks** to show it in bold.
+          roles: [
+            {
+              title: "Senior Software Engineer",
+              duration: "May 2025 - Present",
+              description: [
+                "**Owned production backend services** for a crop-insurance platform, covering REST API design, PostgreSQL data modelling, asynchronous processing, and AWS deployments.",
+                "Designed and built a **multi-stage transaction reconciliation and approval workflow** in Django, processing **~10K transactions and repayments per month** and reducing reconciliation from hours of manual checks to minutes, with stage-specific validation, API orchestration, and a manual-review queue for mismatched records.",
+                "Architected **Celery-based task orchestration** with each reconciliation stage executed as a separate task, configurable retries for recoverable failures, and failure isolation so bad records never block batch processing.",
+                "Designed **shared API quota enforcement** for services used by multiple internal teams, combining cached usage limits with counters striped across **10 database rows** to remove contention on a single hot row.",
+                "Led development of a **Django + React farm-digitization platform**, automating farm-boundary capture through GPS-guided, landmark-based workflows and geospatial validation.",
+              ],
+            },
+            {
+              title: "Software Engineer",
+              duration: "May 2024 - May 2025",
+              description: [
+                "Built **parallel geospatial processing pipelines** that partition thousands of grid cells into non-overlapping chunks across multiple workers, preventing duplicate processing during large backfills.",
+                "Automated insurance and farm-digitization workflows through **WhatsApp integrations**, routing incoming messages to the right backend processing flows and APIs.",
+                "Built a **FastAPI + React image-annotation platform** supporting approximately 20 concurrent annotators, storing images and labels in AWS S3 and a database to produce a ground-truth dataset of approximately **7,000 images**.",
+                "Developed **data pipelines to synchronize geospatial parameters** from external APIs and Google datasets across platform database tables.",
+              ],
+            },
           ],
           color: "#0879bf",
         },
@@ -441,11 +484,11 @@ const experience = {
           logo_path: "dvara_logo.png",
           duration: "Aug 2023 - Jan 2024",
           location: "Dharwad, India",
-          tech: ["Python", "LLMs", "Vector DBs", "PostgreSQL", "ASR"],
+          tech: ["Python", "LLMs", "Vector Databases", "PostgreSQL", "ASR"],
           description: [
-            "Built a real-time voice-enabled RAG application for querying domain-specific financial documents, integrating Whisper for ASR and Pinecone/FAISS for semantic vector search.",
-            "Designed a document ingestion and embedding-management pipeline using vector databases and PostgreSQL metadata storage, supporting incremental updates and retrieval workflows.",
-            "Implemented multilingual ASR pipelines for regional Indian languages using transcription and translation models, enabling cross-language voice interactions.",
+            "Built a **real-time voice-enabled RAG application** for querying domain-specific financial documents, integrating Whisper for ASR and Pinecone/FAISS for semantic vector search.",
+            "Designed a **document ingestion and embedding-management pipeline** using vector databases and PostgreSQL metadata storage, supporting incremental updates and retrieval workflows.",
+            "Implemented **multilingual ASR pipelines** for regional Indian languages using transcription and translation models, enabling cross-language voice interactions.",
           ],
           color: "#000000",
         },
@@ -458,7 +501,7 @@ const experience = {
           location: "Remote",
           tech: ["React", "MySQL"],
           description: [
-            "Designed and built two features for the reporting dashboard using React and MySQL, improving the report generation process and contributing to a 2% increase in client acquisition.",
+            "Designed and built **two features for the reporting dashboard** using React and MySQL, improving the report generation process and contributing to a **2% increase in client acquisition**.",
             "Debugged frontend and backend issues across the stack, improving overall performance and code quality.",
           ],
           color: "#ee3c26",
@@ -469,7 +512,7 @@ const experience = {
       title: "Position of Responsibility",
       experiences: [
         {
-          title: "Class respresentative",
+          title: "Class Representative",
           company: "IIT Dharwad",
           company_url: "https://www.iitdh.ac.in/",
           logo_path: "iidh_logo.svg",
@@ -625,6 +668,7 @@ export {
   seo,
   socialMediaLinks,
   skills,
+  technicalSkills,
   competitiveSites,
   degrees,
   certifications,

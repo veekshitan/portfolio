@@ -1,5 +1,6 @@
 import React from "react";
 import ProjectLanguages from "../../components/projectLanguages/ProjectLanguages";
+import RichText from "../richText/RichText";
 import "./GithubRepoCard.css";
 import { Fade } from "react-reveal";
 
@@ -36,7 +37,7 @@ export default function GithubRepoCard({ repo, theme }) {
             </p>
           </div>
           <p className="repo-description" style={{ color: theme.text }}>
-            {repo.description}
+            <RichText text={repo.description} />
           </p>
           <div className="repo-details">
             <p

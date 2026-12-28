@@ -76,7 +76,6 @@
   text-align: left;
   display: -webkit-box;
   font-family: "Google Sans Regular";
-  -webkit-line-clamp: 4;
   line-height: 1.5;
   -webkit-box-orient: vertical;
   margin-top: 0.8rem;
@@ -88,6 +87,7 @@
 }
 
 .repo-creation-date {
+  white-space: nowrap;
   margin: 0;
   font-family: "Google Sans Regular";
   font-weight: 400;

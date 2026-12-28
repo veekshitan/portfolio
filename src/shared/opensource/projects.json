@@ -5,7 +5,7 @@
       "name": "MyCV – Resume Builder",
       "createdAt": "June 2023",
       "url": "https://github.com/veekshitan/resume-builder",
-      "description": "🔥 Built and deployed a full-stack resume builder with a REST API backend (Node.js + Express), profile-driven template autofill, PDF export, and persistent user data in MongoDB.",
+      "description": "🔥 Built and deployed a full-stack resume builder with a **REST API backend** (Node.js + Express), profile-driven template autofill, PDF export, and persistent user data using MongoDB.",
       "isFork": false,
       "languages": [
         {
@@ -53,7 +53,7 @@
       "name": "Animal Image Classification",
       "createdAt": "April 2023",
       "url": "",
-      "description": "🌀 Trained and compared VGG-16 (0.93 acc.) and ResNet50 (0.92 acc.) CNNs on 26,000 images across 10 categories; benchmarked against a gradient boosting baseline (0.85 acc.), a 9%+ lift with deep learning.",
+      "description": "🌀 Trained and compared VGG-16 (0.93 acc.) and ResNet50 (0.92 acc.) CNN models on **26,000 images across 10 categories**; benchmarked against a gradient boosting baseline (0.85 acc.), demonstrating a 9%+ lift with deep learning.",
       "isFork": false,
       "languages": [
         {
@@ -63,6 +63,18 @@
         {
           "name": "Keras",
           "iconifyClass": "simple-icons:keras"
+        },
+        {
+          "name": "Scikit-learn",
+          "iconifyClass": "simple-icons:scikitlearn"
+        },
+        {
+          "name": "NumPy",
+          "iconifyClass": "logos-numpy"
+        },
+        {
+          "name": "Pandas",
+          "iconifyClass": "simple-icons:pandas"
         },
         {
           "name": "Python",
